@@ -1,0 +1,250 @@
+/* ================= GLOBAL ================= */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f9ff;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+/* ================= HEADER ================= */
+header {
+    background-color: #0d47a1;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+/* ================= NAVBAR ================= */
+nav {
+    background-color: #1565c0;
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 18px;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #bbdefb;
+}
+
+/* REGISTER BUTTON (NAV) */
+.register-btn {
+    background-color: #90caf9;
+    color: #0d3b66;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.register-btn:hover {
+    background-color: #64b5f6;
+}
+
+/* ================= HERO ================= */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: white;
+}
+
+.hero h2 {
+    color: #0d47a1;
+    font-size: 30px;
+}
+
+.hero p {
+    width: 65%;
+    margin: auto;
+    line-height: 1.7;
+    color: #444;
+}
+
+/* ================= SECTIONS ================= */
+.section {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #f4f9ff;
+}
+
+.section h2 {
+    color: #0d47a1;
+}
+
+.section p {
+    width: 70%;
+    margin: 20px auto;
+    line-height: 1.8;
+    color: #555;
+    text-align: justify;
+}
+
+/* SPECIAL SECTION (VISION) */
+.vision p {
+    width: 65%;
+    margin: 25px auto;
+    line-height: 1.8;
+    text-align: justify;
+    color: #555;
+}
+
+/* ================= CARDS ================= */
+.cards {
+    text-align: center;
+    padding: 40px;
+    background-color: white;
+}
+
+.card {
+    display: inline-block;
+    width: 240px;
+    margin: 18px;
+    padding: 25px;
+    background-color: #f4f9ff;
+    border-radius: 12px;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #0d47a1;
+}
+
+.card p {
+    color: #555;
+}
+
+/* ================= FORM (COMMON) ================= */
+.registration {
+    background: white;
+    padding: 25px;
+    width: 320px;
+    margin: 40px auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* FOCUS EFFECT */
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #4a7cff;
+}
+
+/* TEXTAREA */
+textarea {
+    resize: none;
+    height: 100px;
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 20px;
+    background: #1565c0;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0d47a1;
+}
+
+/* ================= FOOTER ================= */
+footer {
+    background-color: #0d47a1;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+/* ================= EXTRA (SMALL BUTTON) ================= */
+.btn {
+    width: 20%;
+    padding: 10px;
+    margin-top: 20px;
+    background: whitesmoke;
+    color: black;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.btn:hover {
+    background: #1565c0;
+    color: white;
+}
+
+
+
+
+
+/* ================= ABOUT PAGE ================= */
+
+.about-section {
+    background: linear-gradient(to right, #e3f2fd, #ffffff);
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.about-section h2 {
+    color: #0d47a1;
+    margin-bottom: 20px;
+}
+
+.about-section p {
+    width: 70%;
+    margin: 15px auto;
+    line-height: 1.8;
+    color: #444;
+    text-align: justify;
+}
+
+/* IMAGE SECTION */
+.about-images {
+    text-align: center;
+    padding: 40px;
+    background-color: #ffffff;
+}
+
+.about-images img {
+    width: 280px;
+    height: 180px;
+    margin: 15px;
+    border-radius: 10px;
+    object-fit: cover;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.about-images img:hover {
+    transform: scale(1.05);
+}
